@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blueprintsmiles.netlify.app/sitemap.xml

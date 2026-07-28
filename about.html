@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Blueprint Smiles | Our Approach to Dental Care</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<meta name="description" content="Blueprint Smiles helps Atlanta dental practices run better, so patients get simpler, fairer, and more comfortable care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF7F1;
+    --cream-deep:#F3ECDF;
+    --teal:#1E4E49;
+    --teal-deep:#153936;
+    --sage:#AFC8B9;
+    --sage-tint:#E9F1EB;
+    --gold:#C9992B;
+    --charcoal:#26302D;
+    --white:#FFFFFF;
+    --max-w:1120px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Work Sans', sans-serif;
+    color:var(--charcoal);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    color:var(--teal-deep);
+    margin:0 0 0.5em 0;
+    line-height:1.15;
+  }
+  p{margin:0 0 1.2em 0;}
+  a{color:inherit;}
+  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 24px;}
+  img{max-width:100%; display:block;}
+
+  /* Header (shared) */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,247,241,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(30,78,73,0.12);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 24px;
+    max-width:var(--max-w); margin:0 auto;
+  }
+  .brand{
+    display:flex; align-items:center; gap:12px;
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.25rem;
+    color:var(--teal-deep);
+    text-decoration:none;
+  }
+  .brand-mark{
+    width:38px; height:38px;
+    border-radius:50%;
+    background:var(--white);
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+    overflow:hidden;
+    box-shadow:0 0 0 1.5px rgba(30,78,73,0.15);
+  }
+  .brand-mark svg{width:20px; height:20px;}
+  .brand-logo-img{width:100%; height:100%; object-fit:cover;}
+  nav.links{display:flex; gap:28px; font-size:0.95rem; font-weight:500;}
+  nav.links a{text-decoration:none; color:var(--charcoal); opacity:0.8; transition:opacity 0.2s;}
+  nav.links a:hover{opacity:1; color:var(--teal);}
+  .nav-cta{
+    background:var(--teal); color:var(--white);
+    padding:10px 20px; border-radius:30px;
+    font-size:0.9rem; font-weight:600;
+    text-decoration:none;
+    white-space:nowrap;
+  }
+  .menu-toggle{display:none; background:none; border:none; cursor:pointer; padding:8px;}
+  .menu-toggle svg{width:24px; height:24px; color:var(--teal-deep);}
+
+  .smile-divider{
+    width:100%; height:48px; overflow:hidden; line-height:0;
+  }
+  .smile-divider svg{width:100%; height:100%; display:block;}
+
+  /* Page hero */
+  .page-hero{
+    padding:80px 0 56px;
+    text-align:center;
+  }
+  .eyebrow{
+    display:inline-block;
+    font-size:0.8rem; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--gold); font-weight:600;
+    margin-bottom:18px;
+  }
+  .page-hero h1{
+    font-size:clamp(2rem, 4.2vw, 3rem);
+    max-width:700px; margin:0 auto 18px;
+    font-weight:600;
+  }
+  .page-hero p{
+    max-width:600px; margin:0 auto;
+    font-size:1.1rem; color:#425049;
+  }
+
+  section{padding:72px 0;}
+
+  /* Story content */
+  .story{
+    max-width:760px; margin:0 auto;
+  }
+  .story p{
+    font-size:1.08rem; color:#333f38;
+  }
+  .story p:first-of-type::first-letter{
+    font-family:'Fraunces', serif;
+    font-size:3.4rem;
+    color:var(--teal);
+    float:left;
+    line-height:0.8;
+    padding-right:10px;
+    padding-top:6px;
+  }
+
+  /* Values strip */
+  .values-strip{
+    background:var(--sage-tint);
+  }
+  .values-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
+  }
+  .value-card{
+    background:var(--white);
+    border-radius:16px;
+    padding:28px 24px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(30,78,73,0.06);
+  }
+  .value-card .mark{
+    width:44px; height:44px; margin:0 auto 16px;
+    border-radius:50%;
+    background:var(--teal);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .value-card .mark svg{width:20px; height:20px;}
+  .value-card h3{font-size:1.1rem; margin-bottom:8px;}
+  .value-card p{font-size:0.95rem; color:#4B5951; margin-bottom:0;}
+
+  /* CTA band */
+  .cta-band{
+    background:var(--teal); color:var(--white);
+    text-align:center;
+  }
+  .cta-band h2{color:var(--white); font-size:clamp(1.6rem, 3vw, 2.2rem);}
+  .cta-band p{color:#DCEAE4; max-width:520px; margin:0 auto 28px;}
+  .btn{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:30px;
+    font-weight:600;
+    text-decoration:none;
+    font-size:0.98rem;
+    transition:transform 0.15s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-gold{background:var(--gold); color:var(--teal-deep);}
+
+  .social-row{
+    display:flex; justify-content:center; gap:14px;
+    margin:18px 0 22px;
+    flex-wrap:wrap;
+  }
+  .social-icon{
+    width:38px; height:38px; border-radius:50%;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(207,226,219,0.25);
+    display:flex; align-items:center; justify-content:center;
+    color:#CFE2DB;
+    transition:background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+  .social-icon svg{width:17px; height:17px;}
+  .social-icon:hover{background:var(--gold); color:var(--teal-deep); transform:translateY(-2px);}
+  .footer-links{margin-bottom:6px;}
+  .footer-links a{color:#CFE2DB; text-decoration:none; margin:0 10px; font-weight:500;}
+  .footer-links a:hover{color:var(--gold);}
+
+  footer{
+    background:var(--teal-deep); color:#CFE2DB;
+    padding:48px 0 32px; text-align:center; font-size:0.9rem;
+  }
+  footer .brand{color:var(--white); justify-content:center; margin-bottom:12px;}
+  footer p{color:#9FB9AF; margin-bottom:6px;}
+
+  @media (max-width:860px){
+    nav.links{display:none;}
+    .menu-toggle{display:block;}
+    .values-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo.jpg" alt="Blueprint Smiles logo" class="brand-logo-img">
+      </span>
+      Blueprint Smiles
+    </a>
+    <nav class="links">
+      <a href="index.html#about">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#why-us">Why Us</a>
+      <a href="index.html#mission">Mission</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Contact Us</a>
+    <button class="menu-toggle" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">About Us</span>
+      <h1>Why We Started Blueprint Smiles</h1>
+      <p>A practical approach to running better dental practices across metro Atlanta, built around fairness, comfort, and follow through.</p>
+    </div>
+  </section>
+
+  <div class="smile-divider">
+    <svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,0 C300,60 900,60 1200,0 L1200,48 L0,48 Z" fill="#E9F1EB"/></svg>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="story">
+        <p>Blueprint Smiles started with a straightforward observation. Dentists are trained to treat people, not to run a business, yet most practices end up buried in scheduling headaches, staffing gaps, and administrative tasks that pull attention away from patients. We built Blueprint Smiles to close that gap for dental practices across metro Atlanta.</p>
+
+        <p>Our approach centers on three things we care about deeply, gratitude, growth, and accountability. Gratitude means we never lose sight of the patients and communities who trust us with their care. Growth means we are always looking for ways to help practices improve, not just get bigger. Accountability means we follow through on what we say we will do, for dentists and patients alike.</p>
+
+        <p>In practice, this looks like taking on the parts of running a dental office that pull time away from patient care. We help manage staffing, handle scheduling systems, and streamline the day to day operations that keep a practice running. When those pieces are working well, dentists spend less time putting out fires and more time actually treating people.</p>
+
+        <p>Affordability matters just as much to us. Too many people skip dental visits because of cost, and that often leads to bigger, more expensive problems down the road. We work with practices to keep pricing fair and services accessible, so cost is not the reason someone avoids the dentist.</p>
+
+        <p>Comfort is the other half of the equation. A dental visit should not feel stressful from the moment you walk in. We help practices create welcoming spaces, cut down on unnecessary wait times, and build a patient experience that feels less clinical and more human.</p>
+
+        <p>We take the same approach with the people who work inside these practices. Dental teams that feel supported, whether through fair schedules, room to grow, or simply being treated well, tend to provide steadier, more attentive care. We see investing in staff as inseparable from investing in patients.</p>
+
+        <p>Beyond the walls of any single office, we care about the neighborhoods we operate in. Healthier practices tend to mean healthier communities, and we try to show up for local initiatives whenever we can, not just as a marketing line but as an actual part of how we operate.</p>
+
+        <p>None of this is about chasing a headline or a quick win. It is slow, practical work, one practice and one patient relationship at a time. That is the version of dentistry we are trying to build across Atlanta, care that feels dependable, fair, and genuinely centered on the people it serves.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="values-strip">
+    <div class="wrap">
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.6-9.5 9-9.5 9Z" stroke="#FBF7F1" stroke-width="1.8"/></svg></div>
+          <h3>Gratitude</h3>
+          <p>A real appreciation for the patients and teams who make this work worthwhile.</p>
+        </div>
+        <div class="value-card">
+          <div class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18l5-6 4 4 7-9" stroke="#FBF7F1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Growth</h3>
+          <p>Small, steady improvements that add up to a better practice over time.</p>
+        </div>
+        <div class="value-card">
+          <div class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z" stroke="#FBF7F1" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Accountability</h3>
+          <p>Doing what we said we would do, even when no one is checking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Curious How This Works Day to Day</h2>
+      <p>Take a look at what our practices offer and how patients across Atlanta experience the difference.</p>
+      <a href="index.html#mission" class="btn btn-gold">Read Our Mission</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo.jpg" alt="Blueprint Smiles logo" class="brand-logo-img">
+      </span>
+      Blueprint Smiles
+    </div>
+    <p>Doctor-led dental support for the greater Atlanta area.</p>
+    <div class="social-row">
+      <a href="https://www.facebook.com/blueprintsmiles" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1Z" fill="currentColor"/></svg></a>
+      <a href="https://www.instagram.com/blueprintsmiles/" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/><circle cx="16.5" cy="7.5" r="1" fill="currentColor"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCMFMpWVD2wjQUtn0fkG01Zw" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="4" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.5-2.5-4.5-2.5Z" fill="currentColor"/></svg></a>
+      <a href="https://www.tiktok.com/@blueprint.smiles" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M14 4v9.5a2.5 2.5 0 1 1-2.5-2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14 4c0 2 1.8 3.6 3.8 3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+      <a href="https://vimeo.com/blueprintsmiles" target="_blank" rel="noopener" aria-label="Vimeo" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 9c1.5-.2 3 1 3.5 3l1.5 6c2-2 4-6 4-8 0-1.2-.8-2-1.8-2-.7 0-1.4.3-2 .8.8-2.6 2.7-4.3 5-4.3 2.4 0 3.8 1.6 3.5 4-.4 3-3 7-6.5 9.5C8.5 20 6 15 5 11c-.3-1-.6-1.7-1-2Z" fill="currentColor"/></svg></a>
+      <a href="https://www.linkedin.com/company/blueprint-smiles" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="8.2" cy="8.5" r="1.1" fill="currentColor"/><path d="M8.2 11v6M12 11v6M12 13.5c0-1.5 1-2.5 2.2-2.5S16 12 16 13.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <a href="https://x.com/blueprintsmiles" target="_blank" rel="noopener" aria-label="X" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+      <a href="https://share.google/M9yDK6KEqRBSlfFlX" target="_blank" rel="noopener" aria-label="Google Business Profile" class="social-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v8M8.5 10.5 12 8l3.5 2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <p class="footer-links"><a href="https://blueprintsmiles.com/" target="_blank" rel="noopener">Visit Our Main Website</a></p>
+    <p>&copy; 2026 Blueprint Smiles. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
